@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1730"><title>Student Education Flow — Smart Education, Effortlessly</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/static/css/style.css"><link rel="stylesheet" href="/static/css/login-3d.css"><link rel="stylesheet" href="/static/css/dashboard-motion.css"><link rel="stylesheet" href="/static/css/dashboard-layout.css?v=spacious-20261203"><link rel="stylesheet" href="/static/css/login-mentor.css?v=backwheel-float-20261203"></head><body>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<section id="login-screen" class="login-screen sef-login" aria-label="Student Education Flow sign in">
+  <div class="sef-auth-side">
+    <header class="sef-topbar">
+      <a class="sef-brand" href="/" aria-label="Student Education Flow home">
+        <span class="sef-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none"><path d="M12 12.6C18 6.9 28.2 9.5 30.8 16.5" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"/><path d="M28 27.4C22 33.1 11.8 30.5 9.2 23.5" stroke="currentColor" stroke-width="4.4" stroke-linecap="round"/><path d="M12.4 23.1C13.7 16.9 20.9 13.7 26.2 17.6" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="28.5" cy="25.9" r="3.2" fill="currentColor"/></svg>
+        </span>
+        <span class="sef-brand-text"><strong>Student Education Flow</strong><small>AI-POWERED CAMPUS OPERATIONS</small></span>
+      </a>
+      <span class="sef-secure-tag"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/></svg> ADMIN PORTAL</span>
+    </header>
+    <div class="sef-auth-center">
+      <div class="sef-auth-content">
+        <div class="sef-overline"><span class="sef-overline-line"></span> YOUR WORKSPACE AWAITS</div>
+        <h1>Welcome <span>back.</span></h1>
+        <p class="sef-intro">A more connected campus starts here. Sign in to keep every school day moving.</p>
+        <form id="login-form" class="sef-form" autocomplete="on">
+          <div class="sef-form-row">
+            <label for="email">Work email <span class="sef-required">*</span></label>
+            <div class="sef-input-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+              <input type="email" id="email" autocomplete="username" value="{{ 'admin@demo.school' if demo_mode else '' }}" required placeholder="name@institution.edu" aria-label="Work email">
+            </div>
+          </div>
+          <div class="sef-form-row">
+            <label for="password">Password <span class="sef-required">*</span></label>
+            <div class="sef-input-wrap">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/></svg>
+              <input type="password" id="password" autocomplete="current-password" value="{{ 'ChangeMe123!' if demo_mode else '' }}" required placeholder="Enter your password" aria-label="Password">
+              <button class="sef-show-pass" type="button" id="toggle-pass" aria-label="Show password">Show</button>
+            </div>
+          </div>
+          <button class="sef-submit login-submit" type="submit"><span>Enter workspace</span><span class="sef-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></span></button>
+        </form>
+        <div class="sef-demo"><span class="sef-demo-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 2.8 6.2L21 11l-6.2 2.8L12 20l-2.8-6.2L3 11l6.2-2.8z"/></svg></span><div>{% if demo_mode %}<strong>Explore the demo workspace</strong><p>Demo credentials are pre-filled for local testing. Change them before going live.</p>{% else %}<strong>Institution administrator access</strong><p>Sign in using your institution administrator credentials.</p>{% endif %}</div><span class="sef-demo-dot" aria-hidden="true"></span></div>
+        <div class="sef-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg> Designed for secure institution workflows</div>
+      </div>
+    </div>
+    <footer class="sef-auth-footer"><span>© 2026 Student Education Flow</span><span class="sef-footer-separator">•</span><span>Made for education, built for what’s next.</span></footer>
+  </div>
+  <div class="sef-showcase sef-mentor-showcase" id="sef-showcase">
+    <div class="sef-noise" aria-hidden="true"></div>
+    <div class="sef-mentor-grid" aria-hidden="true"></div>
+    <div class="sef-showcase-top">
+      <span class="sef-showcase-kicker"><span class="sef-live-dot"></span> AI + EDUCATION, LIVE</span>
+      <span class="sef-version">YOUR INTELLIGENT CAMPUS <span>↗</span></span>
+    </div>
+    <div class="sef-scene sef-mentor-scene" id="sef-scene" aria-label="Futuristic AI robot mentor holding an illuminated holographic education book">
+      <div class="sef-mentor-halo" aria-hidden="true"></div>
+      <div class="sef-mentor-art" id="sef-mentor-art">
+        <img id="sef-mentor-image" src="/static/images/ai-robot-mentor-original.png" class="sef-mentor-image" alt="Futuristic silver AI robot mentor holding a glowing holographic open book beneath a graduation cap, with violet and cyan neon lighting" draggable="false" fetchpriority="high">
+        <!-- When GPU animation is supported this canvas animates small areas of the ORIGINAL image. -->
+        <canvas id="sef-mentor-motion-canvas" class="sef-mentor-motion-canvas" aria-hidden="true"></canvas>
+        <!-- SVG accents are aligned to the original 1672 x 941 artwork using the same contain layout. -->
+        <svg class="sef-mentor-motion-hud" viewBox="0 0 1672 941" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="sef-mentor-neon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#65f6ff"/><stop offset=".55" stop-color="#986dff"/><stop offset="1" stop-color="#72ccff"/></linearGradient>
+            <linearGradient id="sef-mentor-booklight" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00deff" stop-opacity="0"/><stop offset=".44" stop-color="#89eaff" stop-opacity=".9"/><stop offset=".61" stop-color="#ffb3ff" stop-opacity="1"/><stop offset="1" stop-color="#89faff" stop-opacity="0"/></linearGradient>
+            <radialGradient id="sef-mentor-bookbeam"><stop offset="0" stop-color="#d4faff" stop-opacity=".42"/><stop offset=".50" stop-color="#6cbbff" stop-opacity=".15"/><stop offset="1" stop-color="#6cbbff" stop-opacity="0"/></radialGradient>
+            <filter id="sef-mentor-lightblur" x="-75%" y="-75%" width="250%" height="250%"><feGaussianBlur stdDeviation="6"/></filter>
+            <radialGradient id="sef-mentor-blue-core" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#d7ffff" stop-opacity=".75"/>
+              <stop offset=".25" stop-color="#4df6ff" stop-opacity=".48"/>
+              <stop offset=".66" stop-color="#2e8cff" stop-opacity=".16"/>
+              <stop offset="1" stop-color="#2369ff" stop-opacity="0"/>
+            </radialGradient>
+            <filter id="sef-mentor-lighttrail" x="-100%" y="-100%" width="300%" height="300%">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="3.5" result="soft"/>
+              <feMerge><feMergeNode in="soft"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <!-- The headset's circular energy ticks visibly orbit behind the original glass dial. -->
+          <g class="sef-mentor-dial-ticks">
+            <circle cx="1299" cy="186" r="67" fill="none" stroke="#58cfff" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="18 13 3 22 4 13" opacity=".55"/>
+            <circle cx="1299" cy="186" r="57" fill="none" stroke="#75e9ff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 12 12 17" opacity=".66"/>
+            <circle cx="1299" cy="186" r="51" fill="none" stroke="#b4abff" stroke-width="1.6" stroke-dasharray="48 275" opacity=".85"/>
+          </g>
+          <g class="sef-mentor-dial-ticks sef-mentor-dial-opposite">
+            <circle cx="1299" cy="186" r="46" fill="none" stroke="#91d8ff" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="1 14 22 21" opacity=".51"/>
+          </g>
+          <circle class="sef-mentor-dial-bloom" cx="1299" cy="186" r="75" fill="none" stroke="#70baff" stroke-width="7" opacity=".11" filter="url(#sef-mentor-lightblur)"/>
+          <!-- Bright unequal spokes make the CLOCKWISE headset rotation unmistakable.
+               This is an SVG overlay aligned to the ORIGINAL illustration, not a replacement picture. -->
+          <g id="sef-mentor-headset-clockwise" class="sef-mentor-headset-clockwise">
+            <circle cx="1299" cy="186" r="69" fill="none" stroke="#7aeaff" stroke-width="4.8" stroke-linecap="round" stroke-dasharray="70 364" opacity=".80"/>
+            <circle cx="1299" cy="186" r="57" fill="none" stroke="#8ce7ff" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="15 14 4 325" opacity=".82"/>
+            <circle cx="1299" cy="186" r="42" fill="none" stroke="#70c7ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="16 245" opacity=".78"/>
+            <circle cx="1368" cy="186" r="5.3" fill="#d8ffff" filter="url(#sef-mentor-lighttrail)"/>
+            <circle cx="1356" cy="186" r="2.6" fill="#ffffff"/>
+          </g>
+          <g id="sef-mentor-headset-counter" class="sef-mentor-headset-counter">
+            <circle cx="1299" cy="186" r="77" fill="none" stroke="#6fa8ff" stroke-width="2.4" stroke-dasharray="10 11 32 430" opacity=".63"/>
+          </g>
+          <!-- Outer halo behind the robot: brighter light sectors revolve around its head. -->
+          <g id="sef-mentor-back-wheel" class="sef-mentor-back-wheel">
+            <circle cx="1292" cy="266" r="233" fill="none" stroke="#55dfff" stroke-width="5.4" stroke-linecap="round" stroke-dasharray="148 1316" opacity=".86"/>
+            <circle cx="1292" cy="266" r="233" fill="none" stroke="#c1f7ff" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="38 1426" opacity=".96"/>
+            <circle cx="1292" cy="266" r="254" fill="none" stroke="#b09aff" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="92 1504" opacity=".70"/>
+            <circle cx="1292" cy="266" r="212" fill="none" stroke="#71d9ff" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="66 1266" opacity=".54"/>
+            <circle id="sef-mentor-back-orb-1" cx="1525" cy="266" r="6.3" fill="#92ffff" filter="url(#sef-mentor-lighttrail)" opacity=".95"/>
+            <circle id="sef-mentor-back-orb-2" cx="1292" cy="12" r="4.6" fill="#e8faff" filter="url(#sef-mentor-lighttrail)" opacity=".82"/>
+            <circle id="sef-mentor-back-orb-3" cx="1080" cy="266" r="3.9" fill="#b5d6ff" filter="url(#sef-mentor-lighttrail)" opacity=".68"/>
+          </g>
+          <!-- Subtle large halo movement behind the AI mentor's head. -->
+          <g class="sef-mentor-back-aura">
+            <circle cx="1292" cy="266" r="240" fill="none" stroke="#71cfff" stroke-width="2.2" stroke-dasharray="135 180 42 210" opacity=".34"/>
+            <circle cx="1292" cy="266" r="260" fill="none" stroke="#a98aff" stroke-width="2.4" stroke-dasharray="104 250 36 290" opacity=".28"/>
+          </g>
+          <!-- ACTUALLY MOVING holographic blue power source under the mentor.
+               Elliptical paths match the original floor-energy rings (1672x941). -->
+          <g class="sef-mentor-base-energy" aria-hidden="true">
+            <ellipse id="sef-mentor-blue-halo" cx="1145" cy="814" rx="164" ry="36" fill="url(#sef-mentor-blue-core)" opacity=".60"/>
+            <ellipse id="sef-mentor-base-ripple" cx="1145" cy="818" rx="235" ry="30" fill="none" stroke="#5ce8ff" stroke-width="2.5" opacity=".38"/>
+            <ellipse id="sef-mentor-base-outer" cx="1142" cy="807" rx="312" ry="49" fill="none" stroke="#5fe7ff" stroke-width="4.1" stroke-linecap="round" stroke-dasharray="205 90 42 55 70 520" opacity=".76" filter="url(#sef-mentor-lighttrail)"/>
+            <ellipse id="sef-mentor-base-mid" cx="1140" cy="816" rx="255" ry="34" fill="none" stroke="#a5d9ff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="110 125 60 180 40 460" opacity=".74"/>
+            <ellipse id="sef-mentor-base-inner" cx="1145" cy="818" rx="156" ry="19" fill="none" stroke="#b6ffff" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="44 58 130 270" opacity=".82"/>
+            <ellipse cx="1145" cy="814" rx="36" ry="10" fill="#75f9ff" opacity=".20" filter="url(#sef-mentor-lightblur)"/>
+            <g id="sef-mentor-base-sparks" fill="#c6ffff" filter="url(#sef-mentor-lighttrail)">
+              <circle r="5.2"/><circle r="4"/><circle r="3.2"/><circle r="4.2"/><circle r="3.4"/><circle r="2.9"/>
+            </g>
+            <g id="sef-mentor-base-beads" fill="#dfffff" filter="url(#sef-mentor-lighttrail)">
+              <circle r="6.2"/><circle r="4.9"/><circle r="4.7"/>
+            </g>
+          </g>
+          <ellipse class="sef-mentor-book-beam" cx="881" cy="506" rx="251" ry="138" fill="url(#sef-mentor-bookbeam)" opacity=".27"/>
+          <!-- Light runs along the existing book edges: the artwork remains unchanged. -->
+          <g class="sef-mentor-book-shimmer" fill="none" stroke="url(#sef-mentor-booklight)" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M640 477 Q774 466 886 539 Q1028 462 1150 464" stroke-width="4" opacity=".75" />
+            <path d="M660 554 Q775 579 884 608 Q1030 550 1154 556" stroke-width="2.5" opacity=".36" />
+            <path d="M885 542 L886 604" stroke-width="3.3" opacity=".63" />
+          </g>
+          <g class="sef-mentor-book-sparks" fill="#baf8ff">
+            <circle cx="694" cy="469" r="3"/><circle cx="808" cy="496" r="2.6"/><circle cx="980" cy="502" r="2.7"/><circle cx="1091" cy="468" r="2.2"/>
+          </g>
+          <!-- Robotic joint glow, coordinated with gentle localized image deformation. -->
+          <g class="sef-mentor-hand-energy" fill="none" stroke="#7deaff" stroke-width="1.8" stroke-linecap="round">
+            <path d="M696 628 Q751 686 810 671" stroke-dasharray="4 15" opacity=".32"/>
+            <path d="M860 655 Q953 704 1060 674" stroke-dasharray="4 14" opacity=".30"/>
+            <circle cx="812" cy="674" r="9" stroke-dasharray="11 12" opacity=".30"/>
+            <circle cx="1061" cy="675" r="9" stroke-dasharray="11 12" opacity=".26"/>
+          </g>
+        </svg>
+      </div>
+      <div class="sef-mentor-sheen" aria-hidden="true"></div>
+      <div class="sef-mentor-sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="sef-scene-badge"><span class="sef-badge-signal"></span> AI MENTOR <i>·</i> EDUCATION REIMAGINED</div>
+    </div>
+    <div class="sef-mentor-chip sef-mentor-chip-one"><span class="sef-mentor-chip-icon">✦</span><span><strong>Smart attendance</strong><small>Powered by AI automation</small></span></div>
+    <div class="sef-mentor-chip sef-mentor-chip-two"><span class="sef-mentor-chip-icon">◉</span><span><strong>AI parent connect</strong><small>Hindi · English · Hinglish*</small></span></div>
+    <div class="sef-showcase-bottom sef-mentor-caption">
+      <div class="sef-feature-line"><span class="sef-vertical-dash"></span> THE FUTURE OF INTELLIGENT EDUCATION</div>
+      <h2>Smarter campuses.<br><span>Brighter futures.</span></h2>
+      <p>One intelligent workspace for attendance, parent communication, and the school day ahead.</p>
+      <div class="sef-showcase-foot"><div class="sef-scene-metrics"><span><b>05</b> intelligent workflows</span><span class="sef-metric-div"></span><span><b>03</b> supported languages*</span></div><span class="sef-rotate-hint">AI + EDUCATION <span>↗</span></span></div>
+      <small class="sef-language-note">*Multilingual calling requires a configured voice provider.</small>
+    </div>
+  </div>
+</section>
+<div id="app-shell" class="shell hidden">
+ <aside class="sidebar" id="sidebar"><div class="side-logo"><div class="logo-icon">✳</div><span class="brand-name">Student Education Flow</span></div><div class="workspace"><span class="school-avatar">G</span><div><strong id="side-school">Greenfield Academy</strong><small>Institution workspace</small></div><span class="chevron">⌄</span></div><div class="nav-label">WORKSPACE</div><nav id="main-nav" aria-label="Main navigation"><button data-page="dashboard" class="nav-link active"><span class="nav-icon">▦</span> Overview</button><button data-page="attendance" class="nav-link"><span class="nav-icon">▣</span> Attendance</button><button data-page="students" class="nav-link"><span class="nav-icon">♧</span> Students & Parents</button><button data-page="calls" class="nav-link"><span class="nav-icon">◉</span> Voice Call Center</button><button data-page="agents" class="nav-link"><span class="nav-icon">✧</span> AI Agents <span class="nav-count">5</span></button><button data-page="reports" class="nav-link"><span class="nav-icon">▤</span> Reports & Insights</button></nav><div class="nav-label side-bottom-label">MANAGEMENT</div><nav><button data-page="records" class="nav-link"><span class="nav-icon">▥</span> Other Modules</button><button data-page="settings" class="nav-link"><span class="nav-icon">⚙</span> Settings</button></nav><div class="side-spacer"></div><div class="side-help"><div class="help-spark">✦</div><strong>Smarter schools start here.</strong><p>Turn everyday admin work into effortless workflows.</p><button data-page="agents">Explore AI agents →</button></div><button id="logout" class="logout"><span class="user-avatar">SA</span><div><strong id="side-user">School Admin</strong><small>Administrator</small></div><span>⇥</span></button></aside>
+ <main class="main"><header class="topbar"><div class="top-left"><button id="mobile-menu" aria-label="Toggle menu">☰</button><span id="breadcrumb">Workspace <span>/</span> Overview</span></div><div class="top-right"><button id="motion-toggle" class="motion-toggle" type="button" aria-label="Toggle 3D workspace transitions" aria-pressed="true"><span class="motion-star" aria-hidden="true">✦</span> 3D motion on</button><span class="mode-indicator" id="mode-indicator"><span></span> Demo environment</span><span class="header-date" id="header-date"></span><button class="header-avatar" title="Your account">SA</button></div></header><div class="page-wrap" id="page-content"></div><footer>© 2026 Student Education Flow <span>Built for better learning experiences.</span></footer></main>
+</div>
+<div id="modal-overlay" class="modal-overlay hidden"><div class="modal"><div class="modal-heading"><div><span class="eyebrow">STUDENT EDUCATION FLOW WORKSPACE</span><h3 id="modal-title"></h3></div><button id="modal-close" class="icon-button" aria-label="Close">✕</button></div><div id="modal-body"></div></div></div>
+<script src="/static/js/app.js"></script><script src="/static/js/dashboard-motion.js"></script><script defer src="/static/js/login-mentor.js?v=backwheel-float-20261203"></script></body></html>

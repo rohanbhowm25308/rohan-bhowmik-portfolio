@@ -1,0 +1,28 @@
+# Student Education Flow — Render Blueprint (demo/pilot deployment)
+# Import this repo as a Blueprint, or create a Python Web Service manually.
+# Never place real credentials in this file.
+services:
+  - type: web
+    name: student-education-flow
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120 --access-logfile -
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DEMO_MODE
+        value: false
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: ADMIN_SCHOOL
+        value: School Administration
+# After the first deployment, set BASE_URL=https://<your-service>.onrender.com
+# in the Render dashboard before configuring any real Twilio calling.

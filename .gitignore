@@ -1,0 +1,31 @@
+# Secrets: the local demo .env comes in the ZIP, but must NEVER be pushed.
+.env
+.env.*
+!.env.example
+
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local databases, uploads, logs, caches
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+instance/
+*.log
+uploads/
+*.bak
+
+# Operating system / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

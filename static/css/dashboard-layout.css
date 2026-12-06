@@ -1,0 +1,227 @@
+/* Student Education Flow — Spacious navigation + readable AI workspace
+   This only adjusts the authenticated application. The AI Mentor login,
+   animations, business logic, and Flask endpoints remain unchanged. */
+
+@media (min-width: 921px) {
+  #app-shell .sidebar {
+    width: 286px;
+    flex: 0 0 286px;
+    padding: 25px 18px 18px;
+  }
+}
+
+#app-shell .sidebar {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(141,160,231,.3) transparent;
+}
+#app-shell .side-logo {
+  font-size: 17px;
+  letter-spacing: -.38px;
+  padding: 4px 7px 23px;
+  gap: 11px;
+  line-height: 1.23;
+}
+#app-shell .side-logo > .brand-name {
+  max-width: 196px;
+  font-size: inherit;
+  line-height: 1.23;
+}
+#app-shell .side-logo .logo-icon {
+  width: 35px;
+  height: 35px;
+  border-radius: 11px;
+  font-size: 23px;
+}
+#app-shell .workspace {
+  padding: 13px 11px;
+  gap: 11px;
+  margin-bottom: 25px;
+  border-radius: 13px;
+}
+#app-shell .workspace strong { font-size: 13.1px; line-height: 1.35; }
+#app-shell .workspace small { font-size: 11.5px; line-height: 1.4; margin-top: 4px; }
+#app-shell .school-avatar { width: 36px; height: 36px; flex-shrink: 0; font-size: 15px; }
+#app-shell .nav-label {
+  font-size: 10.5px;
+  letter-spacing: 1.5px;
+  padding: 0 12px;
+  margin-bottom: 10px;
+}
+#app-shell .side-bottom-label { margin-top: 23px; }
+#app-shell .nav-link {
+  height: 46px;
+  min-height: 46px;
+  padding: 0 13px;
+  gap: 14px;
+  border-radius: 11px;
+  margin: 2px 0;
+  font-size: 14.2px;
+  letter-spacing: -.06px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+#app-shell .nav-icon { width: 22px; flex-shrink: 0; font-size: 21px; }
+#app-shell .nav-count { font-size: 11.5px; padding: 4px 8px; }
+#app-shell .side-help {
+  padding: 17px;
+  border-radius: 14px;
+  margin: 14px 0;
+}
+#app-shell .side-help strong { font-size: 13px; line-height: 1.45; }
+#app-shell .side-help p { font-size: 11.7px; line-height: 1.6; }
+#app-shell .side-help button { font-size: 11.6px; min-height: 36px; }
+#app-shell .logout { padding: 14px 7px 2px; }
+#app-shell .logout strong { font-size: 12.8px; }
+#app-shell .logout small { font-size: 11.5px; }
+
+/* Use the entire horizontal workspace instead of stopping early. */
+#app-shell .main { min-width: 0; flex: 1 1 0; }
+#app-shell .page-wrap {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  padding: 31px 27px 40px 29px;
+}
+#app-shell #page-content { width: 100%; min-width: 0; }
+#app-shell .stats,
+#app-shell .dashboard-grid,
+#app-shell .agent-grid,
+#app-shell .module-grid,
+#app-shell .wide-panel { width: 100%; max-width: none; }
+#app-shell .agent-grid,
+#app-shell .module-grid { column-gap: 17px; row-gap: 18px; }
+#app-shell .dashboard-grid { gap: 18px; }
+#app-shell .stats { gap: 16px; }
+
+/* Readable typography throughout all sections, not just Overview. */
+#app-shell .page-heading { margin-bottom: 25px; }
+#app-shell .page-heading h1 {
+  font-size: clamp(27px, 2vw, 31px);
+  line-height: 1.22;
+  letter-spacing: -.85px;
+}
+#app-shell .page-heading p { font-size: 13.5px; line-height: 1.55; }
+#app-shell .top-left, #app-shell .top-right { font-size: 12.7px; }
+#app-shell .mode-indicator, #app-shell .motion-toggle { font-size: 11.3px; }
+#app-shell .topbar { padding-left: 29px; padding-right: 27px; }
+#app-shell .stat-card { padding: 20px 21px; min-width: 0; }
+#app-shell .stat-top { font-size: 12.8px; line-height: 1.4; }
+#app-shell .stat-icon { width: 41px; height: 41px; font-size: 21px; }
+#app-shell .stat-value { font-size: 34px; line-height: 1.2; }
+#app-shell .stat-foot { font-size: 12.5px; line-height: 1.5; }
+#app-shell .panel { padding: 23px 24px; }
+#app-shell .panel-heading h3 { font-size: 16px; line-height: 1.35; }
+#app-shell .panel-heading small { font-size: 12.1px; line-height: 1.5; }
+#app-shell .text-link { font-size: 12.8px; }
+#app-shell .legend-row { font-size: 13.3px; }
+#app-shell .legend-row b { font-size: 14.2px; }
+#app-shell .insight { font-size: 12.5px; line-height: 1.7; }
+#app-shell .donut-inner small { font-size: 11.4px; }
+#app-shell .empty { font-size: 13.2px; line-height: 1.8; }
+#app-shell .empty b { font-size: 15.2px; }
+#app-shell .activity-main strong { font-size: 13.8px; }
+#app-shell .activity-main small, #app-shell .activity-main p { font-size: 12.2px; }
+#app-shell .activity-time { font-size: 11.4px; }
+#app-shell .data-table th { font-size: 11.5px; letter-spacing: .25px; }
+#app-shell .data-table td { font-size: 13px; }
+#app-shell .person-cell b { font-size: 13.2px; }
+#app-shell .person-cell small { font-size: 11.7px; }
+#app-shell .metric-inline { font-size: 12.8px; }
+#app-shell .badge { font-size: 11.2px; }
+#app-shell .callout, #app-shell .notice { font-size: 13px; line-height: 1.75; }
+#app-shell .btn { font-size: 13px; min-height: 40px; }
+#app-shell .search-input,
+#app-shell .date-input,
+#app-shell .filter-select,
+#app-shell .form-control { font-size: 13.2px; }
+#app-shell .input-label { font-size: 12.8px; }
+#app-shell .settings-list { font-size: 13px; }
+#app-shell .subsection { font-size: 16px; }
+#app-shell .agent-card, #app-shell .module-card { padding: 23px 21px; min-width: 0; }
+#app-shell .agent-card h3, #app-shell .module-card h3 {
+  font-size: 16px;
+  line-height: 1.4;
+  color: #eef4ff;
+  margin-top: 17px;
+  margin-bottom: 8px;
+}
+#app-shell .agent-card p, #app-shell .module-card p {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #b9c9ea;
+  min-height: 44px;
+}
+#app-shell .agent-bottom {
+  border-top-color: rgba(158, 184, 255, .14);
+  color: #c8d8ef;
+  font-size: 12.8px;
+  margin-top: 17px;
+  padding-top: 17px;
+}
+#app-shell .agent-card .badge,
+#app-shell .module-card .badge { font-size: 11px; }
+#app-shell .reason-item { font-size: 13px; }
+#app-shell .bar-wrap small { font-size: 11px; }
+
+/* Make sure the 3D entrances/tilt remain visible, and don't cover text. */
+#app-shell .stat-card::after,
+#app-shell .panel::after,
+#app-shell .agent-card::after,
+#app-shell .module-card::after { z-index: 0; }
+#app-shell .stat-card > *,
+#app-shell .panel > *,
+#app-shell .agent-card > *,
+#app-shell .module-card > * { position: relative; z-index: 1; }
+
+@media (max-width: 1250px) and (min-width: 921px) {
+  #app-shell .sidebar { width: 266px; flex-basis: 266px; }
+  #app-shell .page-wrap { padding: 25px 22px 34px; }
+  #app-shell .topbar { padding-left: 22px; padding-right: 22px; }
+  #app-shell .agent-grid, #app-shell .module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #app-shell .nav-link { font-size: 13.8px; }
+}
+@media (max-width: 920px) {
+  #app-shell .sidebar {
+    width: 284px;
+    left: -284px;
+  }
+  #app-shell .sidebar.open { left: 0; }
+  #app-shell .page-wrap { padding: 23px 20px 32px; }
+  #app-shell .topbar { padding: 0 20px; }
+  #app-shell .agent-grid, #app-shell .module-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 600px) {
+  #app-shell .page-wrap { padding: 19px 14px 29px; }
+  #app-shell .topbar { padding: 0 14px; }
+  #app-shell .agent-grid, #app-shell .module-grid,
+  #app-shell .stats { grid-template-columns: 1fr; }
+  #app-shell .page-heading h1 { font-size: 26px; }
+  #app-shell .panel { padding: 19px 16px; }
+  #app-shell .stat-card { padding: 17px 18px; }
+  #app-shell .agent-card, #app-shell .module-card { padding: 20px 18px; }
+}
+@media (max-height: 765px) {
+  #app-shell .side-logo { padding-bottom: 16px; }
+  #app-shell .workspace { margin-bottom: 18px; }
+  #app-shell .nav-link { height: 42px; min-height: 42px; }
+  #app-shell .side-bottom-label { margin-top: 16px; }
+  #app-shell .side-help { margin-top: 10px; margin-bottom: 11px; }
+}
+
+/* Keep typography polished even when Google Fonts cannot load. */
+#app-shell .side-logo,
+#app-shell .page-heading h1,
+#app-shell .panel-heading h3,
+#app-shell .subsection,
+#app-shell .stat-value,
+#app-shell .agent-card h3,
+#app-shell .module-card h3,
+#app-shell .donut-inner strong {
+  font-family: 'Manrope', 'DM Sans', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+}
+/* Tall report pages should continue the navy surface below the sticky menu. */
+#app-shell { background: #071120; }

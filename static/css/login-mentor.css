@@ -1,0 +1,312 @@
+/* AI Robot Mentor edition — exact original image, framed for the login hero. */
+.sef-mentor-showcase {
+  background:
+    radial-gradient(ellipse at 78% 16%, rgba(117,63,215,.21), transparent 45%),
+    radial-gradient(ellipse at 36% 53%, rgba(38,67,161,.23), transparent 55%),
+    linear-gradient(155deg, #09132f 0%, #0c1330 44%, #0c1233 72%, #0a1130 100%);
+}
+.sef-mentor-showcase::before {
+  background: radial-gradient(circle at 75% 41%, rgba(99,61,218,.13), transparent 36%);
+}
+.sef-mentor-showcase .sef-showcase-kicker { color:#dbe4ff; border-color:rgba(142,188,255,.25); }
+.sef-mentor-showcase .sef-showcase-top { z-index:7; }
+.sef-mentor-showcase .sef-version { color: #cdd8fa; }
+.sef-mentor-grid {
+  position:absolute; inset:0; z-index:0; pointer-events:none;
+  background-image: linear-gradient(rgba(121,151,225,.035) 1px,transparent 1px), linear-gradient(90deg,rgba(121,151,225,.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, transparent, black 18%, transparent 82%);
+}
+.sef-mentor-showcase .sef-mentor-scene {
+  position:absolute; z-index:2; inset: 61px 0 218px; 
+  display:block; overflow:hidden; pointer-events:none;
+}
+.sef-mentor-showcase .sef-mentor-scene::before { display:none; }
+.sef-mentor-halo { 
+  position:absolute; inset:3% 6% 2% 16%;
+  background:radial-gradient(circle at 70% 47%,rgba(74,124,250,.24),rgba(114,69,207,.10) 35%,transparent 65%);
+  filter:blur(28px); z-index:0;
+}
+.sef-mentor-art {
+  --mentor-base-x: -92px;
+  position:absolute; inset:0; z-index:1;
+  transform:translate3d(calc(var(--mentor-base-x,-24px) + var(--mentor-x,0px)),var(--mentor-y,0px),0) scale(var(--mentor-scale,1.03));
+  transform-origin:55% 53%;
+  transition:transform .17s linear;
+  will-change:transform;
+}
+.sef-mentor-image {
+  width:100%; height:100%; display:block;
+  object-fit:contain; object-position:center;
+  user-select:none; -webkit-user-drag:none;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%, black 7%, black 85%,transparent 100%);
+  mask-image:linear-gradient(to bottom,transparent 0%, black 7%, black 85%,transparent 100%);
+}
+.sef-mentor-sheen {
+  z-index:2; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(115deg,transparent 12%,rgba(119,195,255,.042) 40%,transparent 60%);
+  background-size:200% 100%;
+  animation:sef-mentor-sheen 4.8s linear infinite;
+}
+.sef-mentor-sparkles {position:absolute;inset:0;z-index:2;pointer-events:none;}
+.sef-mentor-sparkles i {
+  position:absolute;width:3px;height:3px;border-radius:50%; background:#bde9ff;
+  box-shadow:0 0 11px #88caff; opacity:.45;
+  animation:sef-mentor-twinkle 1.8s ease-in-out infinite;
+}
+.sef-mentor-sparkles i:nth-child(1){left:29%;top:21%;animation-delay:0s}
+.sef-mentor-sparkles i:nth-child(2){left:12%;top:68%;animation-delay:-1.2s}
+.sef-mentor-sparkles i:nth-child(3){left:84%;top:16%;animation-delay:-2.6s}
+.sef-mentor-sparkles i:nth-child(4){left:48%;top:12%;animation-delay:-.8s}
+.sef-mentor-sparkles i:nth-child(5){left:67%;top:85%;animation-delay:-3.1s}
+.sef-mentor-sparkles i:nth-child(6){left:20%;top:46%;animation-delay:-1.9s}
+.sef-mentor-scene .sef-scene-badge {
+  top:4px; left:50%; transform:translateX(-50%); z-index:5;
+  font-size:8px;letter-spacing:1.2px;
+  background:rgba(11,22,49,.64);
+  color:#d5edff;
+  border-color:rgba(117,190,251,.26);
+}
+.sef-mentor-chip {
+  position:absolute; z-index:5; display:flex;align-items:center; gap:9px;
+  padding:10px 12px; border:1px solid rgba(157,193,252,.23); border-radius:12px;
+  background:rgba(12,19,48,.66);
+  backdrop-filter:blur(15px);
+  box-shadow:0 12px 40px rgba(5,9,29,.24);
+  pointer-events:none;
+  animation:sef-mentor-chip-float 6s ease-in-out infinite;
+}
+.sef-mentor-chip-one {left:5%;top:30%;}
+.sef-mentor-chip-two {right:4%;top:56%;animation-delay:-2.5s;}
+.sef-mentor-chip-icon {display:grid;place-items:center;width:31px;height:31px;flex-shrink:0; border-radius:8px; background:rgba(111,118,252,.25);color:#c9d5ff;font-size:16px;}
+.sef-mentor-chip-two .sef-mentor-chip-icon {background:rgba(64,213,196,.15);color:#8ff3e2;}
+.sef-mentor-chip strong,.sef-mentor-chip small {display:block;white-space:nowrap;}
+.sef-mentor-chip strong {color:#fff;font-size:10px;font-weight:800;}
+.sef-mentor-chip small {color:#bbc9e5;font-size:8.5px;margin-top:4px;}
+.sef-mentor-caption { z-index:6; bottom: 29px; }
+.sef-mentor-caption h2 {font-size:clamp(33px,3vw,47px); margin:12px 0 9px;}
+.sef-mentor-caption h2 span {
+  background:linear-gradient(94deg,#c2acff 0%,#8bc9ff 50%,#77efdd 100%);
+  background-clip:text;-webkit-background-clip:text;color:transparent;
+}
+.sef-mentor-caption .sef-feature-line {color:#8ee9df;}
+.sef-mentor-caption .sef-vertical-dash {background:#65dccf;}
+.sef-mentor-caption>p {max-width:460px;}
+.sef-mentor-caption .sef-showcase-foot {margin-top:18px;}
+@keyframes sef-mentor-sheen{from{background-position:180% 0}to{background-position:-140% 0}}
+@keyframes sef-mentor-twinkle{0%,100%{opacity:.2;transform:translateY(0) scale(.85)}50%{opacity:.95;transform:translateY(-9px) scale(1.15)}}
+@keyframes sef-mentor-chip-float {0%,100%{translate:0 0}50%{translate:0 -7px}}
+@media (max-width:1280px){
+  .sef-mentor-art { --mentor-base-x: -74px; }
+  .sef-mentor-chip-one {left:2%;top:30%;}
+  .sef-mentor-chip-two {right:1.5%;top:58%;}
+}
+@media (max-width:980px){
+  .sef-mentor-art { --mentor-base-x: -54px; }
+  .sef-mentor-showcase .sef-mentor-scene {inset: 57px 0 204px;}
+  .sef-mentor-chip-one {left:8%;top:25%;}
+  .sef-mentor-chip-two {right:7%;top:58%;}
+}
+@media (max-width:570px){
+  .sef-mentor-art { --mentor-base-x: -26px; }
+  .sef-mentor-showcase .sef-mentor-scene {inset: 53px -1% 189px;}
+  .sef-mentor-scene .sef-scene-badge {top:6px;font-size:7px;white-space:nowrap;padding:8px 10px;}
+  .sef-mentor-chip {padding:7px 8px;gap:6px;}
+  .sef-mentor-chip-icon {width:23px;height:23px;font-size:11px;}
+  .sef-mentor-chip strong {font-size:8px;}
+  .sef-mentor-chip small {font-size:7px;}
+  .sef-mentor-chip-one {left:1%;top:25%;}
+  .sef-mentor-chip-two {right:1%;top:57%;}
+  .sef-mentor-caption h2 {font-size:34px;}
+  .sef-mentor-caption .sef-showcase-foot {margin-top:12px;}
+}
+@media (prefers-reduced-motion: reduce){
+  .sef-mentor-art{transition:none!important;transform:none!important;}
+  .sef-mentor-sheen,.sef-mentor-sparkles i,.sef-mentor-chip{animation:none!important;}
+}
+/* On narrow screens, protect the title from overlapping floating labels. */
+@media (max-width:570px){
+  .sef-mentor-chip-two {display:none;}
+}
+
+
+/* === Animated AI Mentor / 2.5D motion edition ===
+   Keep exact source PNG; the WebGL fragment shader moves its individual features.
+   HUD strokes align to the PNG via SVG preserveAspectRatio=xMidYMid meet. */
+.sef-mentor-motion-canvas,
+.sef-mentor-motion-hud {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  display:block;
+  object-fit:contain;
+  -webkit-mask-image:linear-gradient(to bottom, transparent 0%, #000 7%, #000 85%, transparent 100%);
+  mask-image:linear-gradient(to bottom, transparent 0%, #000 7%, #000 85%, transparent 100%);
+}
+.sef-mentor-motion-canvas {
+  z-index:1;
+  opacity:0;
+  transition:opacity .35s ease;
+}
+.sef-mentor-art.sef-mentor-gpu-ready .sef-mentor-image { opacity:0; }
+.sef-mentor-art.sef-mentor-gpu-ready .sef-mentor-motion-canvas { opacity:1; }
+.sef-mentor-motion-hud {z-index:2; overflow:visible; opacity:.88;}
+.sef-mentor-motion-hud .sef-mentor-dial-ticks,
+.sef-mentor-motion-hud .sef-mentor-back-aura {
+  transform-box:view-box;
+  transform-origin:1299px 186px;
+}
+.sef-mentor-motion-hud .sef-mentor-dial-ticks {
+  animation:sef-mentor-headset-dial 3.8s linear infinite;
+}
+.sef-mentor-motion-hud .sef-mentor-dial-opposite {
+  animation-duration:5.4s;
+  animation-direction:reverse;
+}
+.sef-mentor-motion-hud .sef-mentor-back-aura {
+  transform-origin:1292px 266px;
+  animation:sef-mentor-headset-dial 9s linear infinite;
+}
+.sef-mentor-motion-hud .sef-mentor-dial-bloom {
+  animation:sef-mentor-halo-breathe 1.4s ease-in-out infinite;
+}
+.sef-mentor-motion-hud .sef-mentor-book-shimmer {
+  animation:sef-mentor-book-light 1.6s ease-in-out infinite;
+}
+.sef-mentor-motion-hud .sef-mentor-book-shimmer path:nth-child(1) {
+  stroke-dasharray:160 480;
+  animation:sef-mentor-light-travel 1.8s linear infinite;
+}
+.sef-mentor-motion-hud .sef-mentor-book-shimmer path:nth-child(2) {
+  stroke-dasharray:80 380;
+  animation:sef-mentor-light-travel 2.2s linear infinite reverse;
+}
+.sef-mentor-motion-hud .sef-mentor-book-beam {
+  transform-origin:881px 520px;
+  animation:sef-mentor-book-beam-pulse 1.9s ease-in-out infinite;
+}
+.sef-mentor-motion-hud .sef-mentor-book-sparks {
+  transform-origin:881px 500px;
+  animation:sef-mentor-book-sparks 1.5s ease-in-out infinite;
+}
+.sef-mentor-motion-hud .sef-mentor-hand-energy {
+  animation:sef-mentor-hands-glow 1.4s ease-in-out infinite;
+}
+.sef-mentor-motion-hud .sef-mentor-hand-energy path {
+  animation:sef-mentor-hands-dashes 1.7s linear infinite;
+}
+@keyframes sef-mentor-headset-dial {
+  from { transform:rotate(0deg); }
+  to { transform:rotate(360deg); }
+}
+@keyframes sef-mentor-halo-breathe {
+  0%,100% { opacity:.09; filter:drop-shadow(0 0 4px #69c7ff); }
+  50% { opacity:.5; filter:drop-shadow(0 0 15px #78dcff); }
+}
+@keyframes sef-mentor-book-light {
+  0%,100% { opacity:.35; }
+  50% { opacity:.9; }
+}
+@keyframes sef-mentor-light-travel {
+  to { stroke-dashoffset:-640; }
+}
+@keyframes sef-mentor-book-beam-pulse {
+  0%,100% {opacity:.17;transform:scale(.96);}
+  50% {opacity:.45;transform:scale(1.035);}
+}
+@keyframes sef-mentor-book-sparks {
+  0%,100% {opacity:.12;transform:translateY(3px);}
+  50% {opacity:.8;transform:translateY(-7px);}
+}
+@keyframes sef-mentor-hands-glow {
+  0%,100% {opacity:.24;} 50% {opacity:.65;}
+}
+@keyframes sef-mentor-hands-dashes {
+  to {stroke-dashoffset:-90;}
+}
+/* No motion or WebGL effects for users requesting reduced motion. */
+@media (prefers-reduced-motion:reduce) {
+  .sef-mentor-motion-hud *, .sef-mentor-motion-hud *::before, .sef-mentor-motion-hud *::after { animation:none!important; }
+  .sef-mentor-motion-hud {opacity:.30;}
+}
+
+/* === Seamless mentor artwork edges (December 2026) ===
+   The mentor is intentionally shifted left; without this blending, the original
+   image's rectangular right boundary is visible against the dark hero panel.
+   Keep the mentor's location and all WebGL/SVG movement speeds unchanged. */
+.sef-mentor-showcase .sef-mentor-scene {
+  background:
+    radial-gradient(ellipse 66% 76% at 75% 49%, rgba(37, 93, 173, .21), transparent 70%),
+    linear-gradient(90deg, rgba(12, 18, 47, .04), rgba(13, 28, 69, .24));
+}
+/* Full-bleed, defocused ambience continues the artwork behind its fading edge.
+   This stays fixed when the robot moves, so no empty strip opens on the right. */
+.sef-mentor-showcase .sef-mentor-scene::before {
+  display: block;
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: -12% -8%;
+  width: auto;
+  height: auto;
+  aspect-ratio: auto;
+  border-radius: 0;
+  pointer-events: none;
+  background: url("../images/ai-robot-mentor-original.png") center center / cover no-repeat;
+  filter: blur(54px) brightness(.40) saturate(.82);
+  opacity: .40;
+  transform: scale(1.04);
+}
+/* Feather only the far-right edge of the moving original image. The face,
+   hands, central book and blue headset dial remain sharp and unchanged. */
+.sef-mentor-art {
+  -webkit-mask-image: linear-gradient(to right,
+    #000 0%, #000 88%, rgba(0,0,0,.94) 90%,
+    rgba(0,0,0,.63) 95%, transparent 100%);
+  mask-image: linear-gradient(to right,
+    #000 0%, #000 88%, rgba(0,0,0,.94) 90%,
+    rgba(0,0,0,.63) 95%, transparent 100%);
+}
+
+
+/* === Animated dial + floor energy upgrade: December 2026 ===
+   Preserve original image, robot position, edge fade, and other animations. */
+.sef-mentor-motion-hud {
+  /* Let the bright ground emission render at its native base position. */
+  opacity: 1;
+  -webkit-mask-image:linear-gradient(to bottom, transparent 0%, #000 7%, #000 94%, transparent 100%);
+  mask-image:linear-gradient(to bottom, transparent 0%, #000 7%, #000 94%, transparent 100%);
+}
+.sef-mentor-headset-clockwise,
+.sef-mentor-headset-counter,
+.sef-mentor-back-wheel,
+.sef-mentor-base-energy {
+  pointer-events:none;
+  will-change:transform,opacity;
+}
+.sef-mentor-base-energy {
+  isolation:isolate;
+  opacity:.96;
+}
+.sef-mentor-base-energy ellipse,
+.sef-mentor-base-energy circle {
+  paint-order:stroke fill;
+}
+.sef-mentor-motion-hud .sef-mentor-headset-clockwise {
+  filter:drop-shadow(0 0 5px rgba(68,216,255,.50));
+}
+.sef-mentor-motion-hud #sef-mentor-blue-halo {
+  filter:drop-shadow(0 0 11px rgba(57,211,255,.40));
+}
+/* Style-only fallback if dynamic JS is unavailable; JS normally drives motion. */
+@media (prefers-reduced-motion:reduce){
+  .sef-mentor-base-energy, .sef-mentor-headset-clockwise,
+  .sef-mentor-headset-counter, .sef-mentor-back-wheel {filter:none!important;}
+}
+
+
+/* Stronger visible motion for the large blue back dial and more natural book/cap float */
+.sef-mentor-motion-hud .sef-mentor-back-wheel{filter:drop-shadow(0 0 8px rgba(84,225,255,.36)) drop-shadow(0 0 20px rgba(76,145,255,.18)); opacity:.98;}
+.sef-mentor-motion-hud .sef-mentor-back-aura{filter:drop-shadow(0 0 8px rgba(84,225,255,.16));}
