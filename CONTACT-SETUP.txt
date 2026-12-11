@@ -1,0 +1,14 @@
+CONTACT SECTION - BLUE CIRCUIT
+
+The six contact cards and footer use existing profile links and the supplied Indian phone number. WhatsApp opens a conversation with +91 7982914191. A WhatsApp account must be registered with that number.
+
+NETLIFY CONTACT FORM
+1. Open your existing site in the Netlify dashboard.
+2. Go to Forms and enable form detection.
+3. Redeploy the updated Personal Portfolio folder.
+4. Confirm that portfolio-contact appears in Forms. Submit a real test from the deployed site and confirm it is recorded.
+5. To receive email notifications, go to Forms > Submission notifications > Add notification. Select the contact form and an eligible team email address.
+
+Local Live Server does not process Netlify submissions. It provides an email-draft fallback instead. The draft must be sent by the visitor in their mail app. No keys or paid third-party form service are embedded. Netlify usage limits still apply.
+
+Form setup: https://docs.netlify.com/manage/forms/setup/

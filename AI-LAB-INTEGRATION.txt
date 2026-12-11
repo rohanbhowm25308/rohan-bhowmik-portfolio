@@ -1,0 +1,1 @@
+Obsidian crimson edition. Hero robot is fixed, non-interactive, and has no external experience link. Local ember canvas replaces particles.js. Both homepage files updated.

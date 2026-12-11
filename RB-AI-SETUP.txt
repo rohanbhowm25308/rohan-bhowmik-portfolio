@@ -1,0 +1,25 @@
+RB AI ASSISTANT + OPENING SEQUENCE
+================================
+The ten portfolio pages (and the legacy my.html homepage) now share a floating RB chatbot and a roughly 3.5-second outline-to-metallic RB opening animation, once per browser tab session. The existing page transitions, robot artwork, welcome.mp3 recording and portfolio content are retained. Click the opening screen or press Escape to skip it. Reduced-motion preferences skip the intro and floating animation. The back-to-top button moves slightly left so it does not overlap RB.
+
+1. PREVIEW WITHOUT A KEY
+Open index.html with VS Code Live Server. The chat opens and uses local portfolio data if the Groq endpoint is unavailable. It labels this mode "Portfolio guide - local mode" after answering. No key is required for this preview. Use a local HTTP server, not file://.
+
+2. GROQ AI (NETLIFY)
+Get a Groq API key at https://console.groq.com/keys . Do not share it in a chat, front-end code, public GitHub repository, or URL.
+Use the Netlify project connected to your existing portfolio domain. Set the repository base directory to this Personal Portfolio folder if necessary; the included netlify.toml sets the build command, publish directory (dist), and functions directory (netlify/functions).
+In Netlify's project configuration, open Environment variables. Add GROQ_API_KEY with your real key. Mark it secret where available and use the Functions scope if your plan supports scope selection. Trigger a new deployment from the connected repository. The serverless function calls the Groq API with openai/gpt-oss-20b. No API key is sent to the browser.
+A drag-and-drop of the static HTML alone will not build the function. Use a repository-connected Netlify build or the authenticated Netlify CLI deployment workflow.
+
+3. LOCAL AI TESTING
+Install Node.js 20+ and use the terminal in the extracted Personal Portfolio folder.
+The .env file is already included with a safe placeholder and is ignored by Git. Open .env, replace your_groq_api_key_here with your own key, then run:
+  npm run build
+  npx netlify-cli dev
+Open the URL printed by Netlify Dev (normally http://localhost:8888). The static preview uses dist, so rebuild after changing website files. Live Server alone cannot run the function.
+
+4. KNOWLEDGE
+portfolio-knowledge.json is a snapshot of the publicly displayed About, Skills, Experience, 55 project cards and links, 18 roadmap goals, 18 hire-me strengths and contact links. Edit it whenever public profile/project details change. It intentionally excludes private records and does not claim live GitHub statistics. The assistant has no access to private accounts or inboxes. It is instructed not to invent credentials or experience. The browser renders responses as text; no untrusted HTML is inserted. Chat history is kept in the current tab session (clear it using the reset icon). If the key is absent, the API errors or the service is offline, the guide uses its local knowledge.
+
+5. PUBLIC API USAGE
+Requests are bounded, and the function implements a basic best-effort per-IP throttle within each warm serverless instance. This is not comprehensive rate limiting across all instances. Public chat endpoints can be abused, even when the key is kept server-side. Before a public production launch, set appropriate Groq project spend/usage limits and consider Netlify/platform rate limiting or bot protection. The service may consume Groq credits or hit plan limits. The distributed ZIP contains only a placeholder. Do not share or commit a populated .env, and do not serve the project source directory with a public static server after adding a real key. Use Netlify Dev, which serves the dist directory rather than the source folder.

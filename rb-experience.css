@@ -1,0 +1,121 @@
+/* RB opening sequence + portfolio assistant. Scoped to new elements. */
+:root { --rb-cyan: #00d9ff; --rb-ink: #071323; --rb-card: #0c1b31; }
+/* Reference-inspired logo construction: vector outline, metallic fill and scanning HUD. */
+.rb-intro { display:none; }
+html.rb-intro-active .rb-intro { display:grid; }
+.rb-intro { position:fixed; inset:0; z-index:2147483000; place-items:center; overflow:hidden; background:radial-gradient(ellipse at 50% 45%,#112b50 0%,#091527 30%,#050910 73%); color:#effaff; font-family:inherit; animation:rb-intro-failsafe .35s 4.4s forwards; }
+.rb-intro::before { content:""; position:absolute; inset:0; pointer-events:none; opacity:.15; background-image:linear-gradient(90deg,#3977bc22 1px,transparent 1px),linear-gradient(#3977bc22 1px,transparent 1px); background-size:48px 48px; mask-image:radial-gradient(ellipse,#000 10%,transparent 72%); }
+.rb-intro-inner { position:relative; display:flex; flex-direction:column; align-items:center; gap:10px; padding:16px; text-align:center; max-width:100%; }
+.rb-intro-core { position:relative; width:min(440px,88vw,60dvh); aspect-ratio:440/310; display:grid; place-items:center; }
+.rb-intro-hud { display:block; width:100%; height:100%; overflow:visible; }
+/* Improve contrast of the original clockwise HUD dial without altering its geometry or timing. */
+.rb-intro-radar { transform-origin:220px 151px; animation:rb-radar-turn 11s linear infinite; stroke:#8ac5ff; filter:drop-shadow(0 0 1.5px #529aff55); }
+.rb-intro-radar > circle:nth-of-type(1) { stroke-opacity:.40; }
+.rb-intro-radar > circle:nth-of-type(2) { stroke-opacity:.57; }
+.rb-intro-radar > circle:nth-of-type(3) { stroke-opacity:.80; }
+.rb-intro-radar > circle:nth-of-type(4) { stroke-opacity:.45; }
+.rb-intro-radar > path { stroke-opacity:.90; }
+.rb-intro-brackets,.rb-intro-traces { animation:rb-hud-in .5s ease-out both; }
+.rb-intro-letter-outlines { filter:drop-shadow(0 0 3px #418eff) drop-shadow(0 0 9px #2868ff); }
+.rb-intro-outline-r,.rb-intro-outline-b { stroke-dasharray:1; stroke-dashoffset:1; animation:rb-outline-draw 1.02s cubic-bezier(.3,.1,.3,1) forwards; }
+.rb-intro-outline-b { animation-delay:.16s; }
+.rb-intro-letter-fills { opacity:0; filter:drop-shadow(0 0 9px #286aff80); animation:rb-metal-reveal .27s 1.03s ease-out forwards; }
+.rb-intro-letter-shine { opacity:0; animation:rb-metal-sweep .95s 1.28s ease-in-out forwards; }
+.rb-intro-nodes { opacity:0; filter:drop-shadow(0 0 4px #579cff); animation:rb-node-pulse 1.1s .65s ease-in-out infinite alternate; }
+.rb-intro-scan { animation:rb-scan-line 2.25s linear infinite; }
+.rb-intro-name { margin:0; color:#eef6ff; font-size:clamp(21px,4vw,31px); font-weight:700; letter-spacing:.05em; animation:rb-hud-in .65s .3s both; }
+.rb-intro-caption { color:#9cb8d9; font-size:11px; text-transform:uppercase; letter-spacing:.23em; }
+.rb-intro-progress { width:min(280px,68vw); height:2px; border-radius:8px; background:#142a45; overflow:hidden; }
+.rb-intro-progress::after { content:""; display:block; width:100%; height:100%; background:linear-gradient(90deg,#2b5bd1,#77ccff); box-shadow:0 0 10px #4d91ff; transform-origin:left; animation:rb-fill 3.12s linear both; }
+.rb-intro-skip { color:#8b9cb0; font-size:10px; letter-spacing:.04em; }
+.rb-intro.rb-intro-exit { animation:rb-intro-failsafe .224s ease forwards; pointer-events:none; }
+@keyframes rb-radar-turn { to { transform:rotate(360deg); } }
+@keyframes rb-hud-in { from { opacity:0; } to { opacity:1; } }
+@keyframes rb-outline-draw { to { stroke-dashoffset:0; } }
+@keyframes rb-metal-reveal { from { opacity:0; filter:drop-shadow(0 0 4px #286aff50); } 85% { opacity:1; filter:drop-shadow(0 0 19px #69aaffd0); } to { opacity:1; filter:drop-shadow(0 0 9px #286aff80); } }
+@keyframes rb-metal-sweep { 0% { opacity:0; transform:translateY(0); } 20%,80% { opacity:1; } 100% { opacity:0; transform:translateY(205px); } }
+@keyframes rb-node-pulse { from { opacity:.1; } to { opacity:.85; } }
+@keyframes rb-scan-line { from { transform:translateY(0); } to { transform:translateY(238px); } }
+@keyframes rb-fill { from {transform:scaleX(.02)} to {transform:scaleX(1)} }
+@keyframes rb-intro-failsafe { to { opacity:0; visibility:hidden; pointer-events:none; } }
+/* Keep the existing scroll-to-top control clear of the new launcher. */
+.portfolio-page .portfolio-top-button { right:90px!important; bottom:22px!important; width:44px!important; height:44px!important; }
+.rb-assistant, .rb-assistant * { box-sizing:border-box; }
+.rb-assistant { position:fixed; inset:auto 22px 22px auto; z-index:22000; font-family:inherit; color:#eaf6ff; line-height:1.5; font-size:15px; }
+.rb-assistant button, .rb-assistant textarea { font-family:inherit; }
+.rb-launcher { display:grid; place-items:center; position:relative; border-radius:50%; width:62px; height:62px; padding:0; cursor:pointer; color:#fff; background:radial-gradient(circle at 35% 24%,#2c9dee,#0a315d 60%,#091729); border:1.5px solid #5ae6ff; box-shadow:0 0 0 5px #00b9ef16,0 0 20px #00b9ef75,0 10px 28px #0009; animation:rb-hover 3.4s ease-in-out infinite; transition:box-shadow .2s; }
+.rb-launcher:hover { box-shadow:0 0 0 6px #00b9ef2c,0 0 27px #00ceffbd,0 10px 28px #0009; }
+.rb-launcher:focus-visible,.rb-assistant button:focus-visible,.rb-assistant a:focus-visible,.rb-assistant textarea:focus-visible { outline:2px solid #8ff4ff; outline-offset:3px; }
+.rb-launcher-logo,.rb-chat-avatar { color:#f1fdff; font-size:25px; font-weight:800; font-style:italic; line-height:1; letter-spacing:-1.8px; text-shadow:0 0 9px #5eeaff; }
+.rb-launcher::after { content:""; position:absolute; top:2px; right:2px; width:11px; height:11px; border-radius:50%; background:#57f9be; border:2px solid #0a243b; box-shadow:0 0 9px #57f9be85; }
+.rb-launcher[aria-expanded="true"] { animation:none; }
+.rb-launcher[aria-expanded="true"]::after { display:none; }
+.rb-launcher[aria-expanded="true"] .rb-launcher-logo { font-size:27px; font-style:normal; letter-spacing:0; }
+@keyframes rb-hover { 0%,100% { translate:0 0; } 50% { translate:0 -5px; } }
+.rb-chat-panel[hidden] { display:none!important; }
+.rb-chat-panel { position:absolute; right:0; bottom:78px; width:min(398px,calc(100vw - 32px)); height:min(570px,calc(100dvh - 118px)); display:flex; flex-direction:column; border:1px solid #309ac59c; border-radius:20px; background:linear-gradient(150deg,#102742 0%,#0a172a 60%,#081322 100%); box-shadow:0 16px 58px #000a,0 0 25px #00b9ff24; overflow:hidden; transform-origin:bottom right; animation:rb-chat-in .24s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes rb-chat-in { from { opacity:0; transform:translateY(12px) scale(.94); } to {opacity:1;transform:translateY(0) scale(1);} }
+.rb-chat-header { display:flex; flex:0 0 auto; align-items:center; gap:11px; padding:14px 15px; border-bottom:1px solid #235170; background:#0c223b; }
+.rb-chat-avatar { flex:none; width:40px; height:40px; display:grid; place-items:center; font-size:19px; border:1px solid #3acbe0; border-radius:50%; background:#123353; box-shadow:0 0 13px #00b9ef26; }
+.rb-chat-heading { flex:1; min-width:0; }
+.rb-chat-heading strong { display:block; color:#f2faff; font-size:16px; line-height:1.35; }
+.rb-chat-status { display:flex; align-items:center; gap:6px; color:#aac5da; font-size:11px; margin-top:3px; }
+.rb-chat-status::before { content:""; width:6px; height:6px; border-radius:50%; background:#6acbff; }
+.rb-chat-status[data-mode="ai"]::before { background:#54f2b1; }
+.rb-chat-icon { display:grid; place-items:center; width:31px; height:31px; flex:none; background:transparent; border:1px solid #274862; color:#c6e4f6; border-radius:9px; cursor:pointer; padding:0; }
+.rb-chat-icon:hover { background:#17415c; color:#fff; }
+.rb-chat-icon svg, .rb-chat-send svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round; }
+.rb-chat-log { flex:1 1 auto; min-height:0; overflow:auto; overscroll-behavior:contain; padding:15px; display:flex; flex-direction:column; align-items:stretch; gap:11px; scrollbar-width:thin; scrollbar-color:#24597a transparent; }
+.rb-chat-message { max-width:93%; width:fit-content; padding:10px 12px; border-radius:13px; white-space:pre-wrap; overflow-wrap:anywhere; font-size:14px; line-height:1.6; margin:0; }
+.rb-chat-message[data-role="assistant"] { align-self:flex-start; background:#152b43; border:1px solid #27445e; color:#e7f4ff; border-bottom-left-radius:4px; }
+.rb-chat-message[data-role="user"] { align-self:flex-end; background:#087b9e; border:1px solid #17c1df5c; color:#fff; border-bottom-right-radius:4px; }
+.rb-chat-message a { color:#86eaff; text-decoration:underline; }
+.rb-chat-message.rb-thinking { color:#9cbcd4; font-size:13px; }
+.rb-chat-chips { flex:0 0 auto; padding:7px 12px 10px; display:flex; gap:6px; overflow:auto; scrollbar-width:thin; }
+.rb-chat-chips button { cursor:pointer; flex:0 0 auto; color:#ade9fa; background:#102d45; border:1px solid #245c79; border-radius:99px; font-size:11px; padding:6px 10px; }
+.rb-chat-chips button:hover { background:#1b4666; color:#fff; }
+.rb-chat-compose { padding:11px 12px 8px; border-top:1px solid #254662; display:flex; gap:8px; align-items:flex-end; flex:none; }
+.rb-chat-compose textarea { min-width:0; width:100%; resize:none; padding:10px 11px; min-height:45px; max-height:100px; border:1px solid #335873; border-radius:12px; background:#091525; color:#e9f6ff; outline:none; font-size:14px; line-height:1.4; }
+.rb-chat-compose textarea:focus { border-color:#00b9df; }
+.rb-chat-compose textarea::placeholder { color:#8ca8c0; }
+.rb-chat-send { display:grid; place-items:center; flex:0 0 44px; height:44px; border:0; border-radius:12px; color:#062039; background:linear-gradient(135deg,#5eeaff,#00b3e8); box-shadow:0 0 12px #00b9df34; cursor:pointer; }
+.rb-chat-send:disabled,.rb-chat-chips button:disabled { opacity:.48; cursor:default; }
+.rb-chat-note { margin:0; padding:0 12px 10px; text-align:center; color:#93aec7; font-size:10px; line-height:1.45; }
+@media(max-width:600px) { .rb-assistant { right:14px; bottom:max(14px,env(safe-area-inset-bottom)); } .rb-launcher { width:56px;height:56px; } .rb-chat-panel { bottom:68px; width:min(398px,calc(100vw - 28px)); height:min(570px,calc(100dvh - 96px)); } .portfolio-page .portfolio-top-button { right:78px!important; bottom:15px!important; } }
+@media(prefers-reduced-motion:reduce) { .rb-intro { display:none!important; } .rb-launcher,.rb-chat-panel { animation:none!important; } }
+/* The portfolio's global section padding must not apply inside the chat. */
+.rb-assistant .rb-chat-panel { padding:0; text-align:left; margin:0; min-height:0; }
+.rb-launcher:hover,.rb-launcher:focus-visible { animation-play-state:paused; }
+.rb-chat-log { scroll-behavior:auto; }
+.rb-chat-message { flex:none; }
+
+/* RB brand refresh: independent navigation monogram, centered launcher glyph. */
+.portfolio-page .portfolio-nav .rb-nav-brand {
+  display:grid; place-items:center; width:88px; height:48px;
+  padding:0; margin:0; flex:0 0 auto; line-height:0; text-decoration:none;
+  border-radius:10px; isolation:isolate;
+}
+.rb-nav-mark { display:block; width:88px; height:48px; overflow:visible; }
+.rb-nav-letters { filter:drop-shadow(0 0 3px #397efb88); }
+.rb-nav-orbit-light { filter:drop-shadow(0 0 2px #79cfff) drop-shadow(0 0 3px #397eff); animation:rb-nav-orbit-flow 3.2s linear infinite; }
+.rb-nav-brand:hover .rb-nav-letters { filter:drop-shadow(0 0 4px #70c9ffb0); }
+@keyframes rb-nav-orbit-flow { from { stroke-dashoffset:100; } to { stroke-dashoffset:0; } }
+/* Center the visible paths, independently of Poppins, italic overhang or line height. */
+.rb-assistant .rb-launcher-logo {
+  position:absolute; inset:0; margin:0; padding:0; display:grid; place-items:center;
+  width:100%; height:100%; line-height:0; font-style:normal; letter-spacing:0;
+  color:#f1fdff; pointer-events:none; text-shadow:none;
+}
+.rb-launcher-mark { display:block; width:40px; height:27px; overflow:visible; filter:drop-shadow(0 0 4px #5eeaff99); }
+.rb-launcher-close { display:none; width:25px; height:25px; }
+.rb-launcher[aria-expanded="true"] .rb-launcher-mark { display:none; }
+.rb-launcher[aria-expanded="true"] .rb-launcher-close { display:block; }
+@media(max-width:600px) {
+  .portfolio-page .portfolio-nav .rb-nav-brand,.rb-nav-mark { width:76px; height:42px; }
+  .rb-launcher-mark { width:36px; height:24px; }
+}
+@media(prefers-reduced-motion:reduce) { .rb-nav-orbit-light { animation:none; } }
+
+.rb-sound-choice { position:fixed; bottom:max(20px,env(safe-area-inset-bottom)); left:16px; z-index:2147483500; display:flex; align-items:stretch; border:1px solid #5487ae; border-radius:12px; overflow:hidden; background:#10283d; box-shadow:0 4px 20px #0006; }
+.rb-sound-choice button { color:#fff; background:transparent; border:0; padding:10px 12px; min-height:42px; font:600 14px/1.3 system-ui,sans-serif; cursor:pointer; }
+.rb-sound-choice button:focus-visible { outline:2px solid #72ceff; outline-offset:-3px; }

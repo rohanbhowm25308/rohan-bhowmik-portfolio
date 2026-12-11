@@ -1,0 +1,79 @@
+/* Voice typing stays inside the existing RB chat composer. */
+.rb-assistant .rb-chat-compose {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+.rb-assistant .rb-chat-compose textarea {
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  font-size: 16px;
+}
+.rb-assistant .rb-chat-mic,
+.rb-assistant .rb-chat-send {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+}
+.rb-assistant .rb-chat-mic {
+  display: grid;
+  place-items: center;
+  border: 1px solid #398ab6;
+  border-radius: 12px;
+  background: #112f4c;
+  color: #a2eaff;
+  cursor: pointer;
+  transition: background .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.rb-assistant .rb-chat-mic svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.rb-assistant .rb-chat-mic .rb-mic-stop { display: none; }
+.rb-assistant .rb-chat-mic:hover:not(:disabled) {
+  background: #1a4568;
+  border-color: #71d8ff;
+}
+.rb-assistant .rb-chat-mic:focus-visible,
+.rb-assistant .rb-chat-send:focus-visible {
+  outline: 2px solid #a0edff;
+  outline-offset: 3px;
+}
+.rb-assistant .rb-chat-mic[data-state="listening"],
+.rb-assistant .rb-chat-mic[data-state="starting"] {
+  color: #fff;
+  background: #0b72a4;
+  border-color: #63dbff;
+  box-shadow: 0 0 0 3px #45ceff22, 0 0 16px #22c8ff48;
+}
+.rb-assistant .rb-chat-mic[data-state="listening"] .rb-mic-symbol,
+.rb-assistant .rb-chat-mic[data-state="starting"] .rb-mic-symbol { display: none; }
+.rb-assistant .rb-chat-mic[data-state="listening"] .rb-mic-stop,
+.rb-assistant .rb-chat-mic[data-state="starting"] .rb-mic-stop { display: block; }
+.rb-assistant .rb-chat-mic:disabled { opacity: .48; cursor: default; }
+.rb-assistant .rb-chat-voice-status {
+  flex: none;
+  min-height: 17px;
+  margin: 0;
+  padding: 0 12px 7px;
+  color: #a2c8e3;
+  font-size: 11px;
+  line-height: 1.45;
+  text-align: left;
+}
+.rb-assistant .rb-chat-voice-status[data-state="listening"] { color: #82e4ff; }
+.rb-assistant .rb-chat-voice-status[data-state="error"] { color: #ffd6ae; }
+@media (max-width: 360px) {
+  .rb-assistant .rb-chat-compose { gap: 6px; padding-inline: 9px; }
+  .rb-assistant .rb-chat-compose textarea { padding-inline: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rb-assistant .rb-chat-mic { transition: none; }
+}

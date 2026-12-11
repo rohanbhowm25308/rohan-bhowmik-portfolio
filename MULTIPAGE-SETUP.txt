@@ -1,0 +1,9 @@
+PERSONAL PORTFOLIO - MULTI-PAGE EDITION
+
+Open index.html using VS Code Live Server, or deploy the complete Personal Portfolio folder as the Netlify publish directory. my.html is a compatible homepage alias.
+
+Each major section now has its own HTML file. The top menu and previous/next navigation link to real pages. Page transitions use a short exit pop-up and staggered card entrances; reduced-motion preferences are respected. The original robot and ElevenLabs recording are unchanged. Voice commands now navigate between pages.
+
+Netlify: enable Forms detection and redeploy. The portfolio-contact form is now in contact.html. External GitHub data and speech recognition still require internet/browser support.
+
+Updated edition: 10 main pages plus the my.html homepage alias. Tech Roadmap and Why Hire Me each have 18 cards. Career grids use six columns on wide desktops and reflow on smaller screens. Every main page includes the same RB footer. Previous and Next links skip the removed Achievements page; the old certificate gallery code and voice command have also been removed.

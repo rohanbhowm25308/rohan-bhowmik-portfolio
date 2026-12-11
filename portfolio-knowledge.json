@@ -1,0 +1,1002 @@
+{
+  "name": "Rohan Bhowmik",
+  "education": "Third-year B.Tech Computer Science Engineering student",
+  "summary": [
+    "Hello! I'm Rohan Bhowmik , a third-year B.Tech Computer Science Engineering student focused on Artificial Intelligence, Machine Learning, Data Science, Generative AI, Agentic AI and Full-Stack Development . I have completed my study of Data Structures and Algorithms (DSA) using Python , strengthening my foundation in algorithmic thinking, problem-solving and writing efficient code.",
+    "Through hands-on projects, internships and hackathons, I have built AI-powered applications, intelligent agents, computer vision solutions, data analytics dashboards, web platforms and Android applications. I work with Python, SQL, machine learning libraries, Flask, HTML, CSS and JavaScript to turn ideas into practical, user-focused solutions, from data analysis and model development to application integration and deployment.",
+    "I value clean code, continuous learning, collaboration and ownership. My goal is to grow as an AI/ML and software engineer, deepen my expertise in system design and scalable engineering, and contribute to reliable, meaningful products that solve real-world problems. I am open to internships and early-career opportunities where I can contribute, learn from experienced engineers and grow through challenging work."
+  ],
+  "specializations": [
+    "AI/ML",
+    "Data Science",
+    "Generative AI",
+    "Agentic AI",
+    "Full-Stack Development",
+    "Data Structures and Algorithms (Python)"
+  ],
+  "skills": [
+    "AI/ML",
+    "Data Science",
+    "SQL",
+    "Python",
+    "Flask",
+    "HTML & CSS",
+    "Javascript"
+  ],
+  "experience": [
+    {
+      "area": "Frontend Development",
+      "title": "Web Development",
+      "technologies": "HTML • CSS • JavaScript",
+      "description": "Developed responsive and modern websites using HTML, CSS, and JavaScript. Built multiple real-world projects including Netflix Clone, Spotify Clone, Hotel Booking Website, E-Learning Platform, Weather Dashboard, Movie Finder, Food Delivery Website, Product Catalog Page, Product Landing Page and many more with a strong focus on clean UI, responsive design, and user experience."
+    },
+    {
+      "area": "Data Science",
+      "title": "Data Science & Machine Learning",
+      "technologies": "Python • Pandas • NumPy • Matplotlib • SQL • Mathematics • Data Visualization",
+      "description": "Gained practical experience in Data Science by working on Exploratory Data Analysis (EDA), Feature Engineering, Unsupervised Learning(Customer Segmentation Analysis), E-Commerce Product Return Sustainability Prediction, Supervised-Learning-Fraud-Detection-Pipeline, E-Commerce Product Return Sustainability Prediction, NLP & Sentiment Analysis and data visualization to extract meaningful insights from real-world datasets."
+    },
+    {
+      "area": "Artificial Intelligence",
+      "title": "AI & Machine Learning",
+      "technologies": "Python • Flask • Computer Vision • NLP • DL • LangChain • Gen AI • Prompt Eng • APIs",
+      "description": "Built intelligent AI applications including AI Smart Chatbot, A* Maze Solver, Hand Gesture Recognition, Personal Voice Assistant, Medical Diagnosis Assistant, and AI Sentiment Analysis Dashboard using Python, Flask, Machine Learning & Computer Vision & NLP Sentiment Analysis Dasboard."
+    },
+    {
+      "area": "Professional Experience",
+      "title": "Internships & Real-World Projects",
+      "technologies": "ISRO-IIRS AI/ML Training Programme – Geodata Analysis • IBM SkillsBuild 1M1B – AI for Sustainability Internship • IBM SkillsBuild Gen AI & Cloud Computing • TCS iON Career Edge – AI Foundation • Oracle Certified Foundations Associate – Agentic AI • LaunchED Global • Data Alcott Systems • Syntecxhub • Elevate Labs • Coding Blocks School of Technology • AI For Better Life • Decode Labs • DevTown • Cognetix Global Technology LLP • Devstack Technologies • CyberWarLab",
+      "description": "Successfully completed internships and hands-on training while developing 25+ real-world projects across Web Development, Data Science, AI/ML, and Android Development. Collaborated on industry-oriented projects, enhanced problem-solving skills, Quick learning, Critical Thinking, Adaptability, Time Management and gained practical experience in modern software development workflows."
+    },
+    {
+      "area": "Professional Experience",
+      "title": "Unique Project",
+      "technologies": "",
+      "description": "Currently developing a next-generation intelligent application designed to\n                         solve real-world problems through creativity, modern web technologies, and\n                         AI-powered features. The project is under active development and will be\n                         unveiled soon as one of my most ambitious creations."
+    }
+  ],
+  "roadmap": [
+    "Advanced DSA in Python & Coding Interview Practice",
+    "System Design & Scalable Software Architecture",
+    "Generative AI, LLMs & RAG",
+    "Agentic AI & Multi-Agent Systems",
+    "Advanced Machine Learning, Data Science & Computer Vision",
+    "Full-Stack Engineering, REST APIs & Databases",
+    "Cloud Computing, MLOps & CI/CD",
+    "Software Testing, Security & Code Quality",
+    "Deep Learning, PyTorch & TensorFlow",
+    "LLM Evaluation, Prompt Engineering & Fine-Tuning",
+    "Vector Databases & Semantic Search",
+    "Data Engineering, ETL & Data Pipelines",
+    "Distributed Systems & Microservices",
+    "Docker, Kubernetes & Containerization",
+    "API Authentication & Secure Application Design",
+    "Observability, Monitoring & Performance Engineering",
+    "Open-Source Collaboration & Code Reviews",
+    "Responsible AI, Privacy & Model Governance"
+  ],
+  "strengths": [
+    "Python DSA & Algorithmic Problem-Solving",
+    "Applied AI/ML & Data Science Project Experience",
+    "Generative AI & Agentic AI Development",
+    "Full-Stack Web Development & API Integration",
+    "End-to-End Project Development, Git & Deployment",
+    "Hackathon Experience, Teamwork & Collaboration",
+    "Ownership, Adaptability & Continuous Learning",
+    "Data Cleaning, EDA & Feature Engineering",
+    "SQL & Data-Driven Decision Making",
+    "Model Training, Evaluation & Interpretation",
+    "Computer Vision & NLP Applications",
+    "Responsive UI & User-Centered Development",
+    "Python Backend Development with Flask",
+    "Practical Android Application Development",
+    "Research-Oriented Thinking & Experimentation",
+    "Technical Communication & Documentation",
+    "Translating Business Needs into Technical Solutions",
+    "Internship & Industry-Oriented Learning"
+  ],
+  "projects": [
+    {
+      "title": "AI Smart Chatbot",
+      "category": "AI/ML",
+      "description": "Intelligent conversational chatbot powered by AI.",
+      "links": [
+        {
+          "url": "https://effervescent-duckanoo-df2eab.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/AI-Smart-Chatbot",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Nova - AI Career Recommendation Engine",
+      "category": "AI/ML",
+      "description": "An AI-powered career intelligence platform that uses AI/ML, Generative AI, and Data Science to provide personalized career recommendations, skill-gap analysis, learning paths, and career roadmaps.",
+      "links": [
+        {
+          "url": "https://glowing-strudel-81f1c4.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Nova-AI-Career-Recommendation-Engine",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "E-Learning Platform",
+      "category": "Web Development",
+      "description": "An interactive online learning platform designed to provide access to educational resources, courses, and skill development opportunities.",
+      "links": [
+        {
+          "url": "https://monumental-creponne-461fc1.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/E-Learning-Platform",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Hand Gesture Recognition",
+      "category": "AI/ML",
+      "description": "Computer Vision based system.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/AI-Hand-Gesture-Recognition",
+          "label": "View Project"
+        }
+      ]
+    },
+    {
+      "title": "Netflix Clone",
+      "category": "Web Development",
+      "description": "Responsive Netflix UI built using HTML & CSS.",
+      "links": [
+        {
+          "url": "https://stupendous-daifuku-4da24c.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Netflix-Clone",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Movie Finder App",
+      "category": "Web Development",
+      "description": "A movie discovery application that helps users search for films, explore details, and enhance their entertainment experience.",
+      "links": [
+        {
+          "url": "https://hilarious-gelato-37f449.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Movie-Finder-App-Webpage",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Weather Dashboard",
+      "category": "Web Development",
+      "description": "Real-time weather application with responsive design.",
+      "links": [
+        {
+          "url": "https://dreamy-moxie-c05ff6.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Weather-Dashboard",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Advanced Calculator",
+      "category": "Web Development",
+      "description": "A modern calculator featuring a responsive interface and smooth user experience for performing mathematical operations.",
+      "links": [
+        {
+          "url": "https://relaxed-queijadas-744e98.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Advanced-Calculator",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Temperature Converter",
+      "category": "Web Development",
+      "description": "A responsive temperature conversion tool that converts values between Celsius, Fahrenheit, and Kelvin instantly.",
+      "links": [
+        {
+          "url": "https://sparkling-raindrop-0c9cbd.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Temperature-Converter",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Age Calculator",
+      "category": "Web Development",
+      "description": "An interactive age calculator that accurately determines age in years, months, and days based on the user's date of birth.",
+      "links": [
+        {
+          "url": "https://guileless-beijinho-26fa48.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Age-Calculator",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Advanced Stopwatch",
+      "category": "Web Development",
+      "description": "A sleek stopwatch application with start, pause, reset, and lap functionality.",
+      "links": [
+        {
+          "url": "https://stunning-belekoy-cd8a5d.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Advanced-Stop-Watch",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Hotel Booking Website",
+      "category": "Web Development",
+      "description": "Modern hotel reservation interface with responsive UI.",
+      "links": [
+        {
+          "url": "https://precious-liger-20c754.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Hotel-Event-Booking-Website",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Product Catalog Website",
+      "category": "Web Development",
+      "description": "A visually appealing product showcase platform that allows users to explore products through an organized and responsive interface.",
+      "links": [
+        {
+          "url": "https://mellifluous-crostata-56bafc.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Product-Catalog-Website",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "AI Personal Voice Assistant",
+      "category": "AI/ML",
+      "description": "Python-based voice assistant for performing smart tasks.",
+      "links": [
+        {
+          "url": "https://prismatic-cranachan-31c1ff.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/AI-Personal-Voice-Assistant",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Career Guidance Assistant",
+      "category": "AI/ML",
+      "description": "An AI-powered career guidance assistant that analyzes skills, interests, and goals to provide personalized career paths, learning recommendations, and actionable guidance.",
+      "links": [
+        {
+          "url": "https://career-guidance-assistant.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Career-Guidance-Assistant/",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "ProjectDNA AI Recommender",
+      "category": "AI/ML",
+      "description": "AI-powered platform that delivers personalized project recommendations based on skills and interests.",
+      "links": [
+        {
+          "url": "https://projectdna-ai-recommender.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/ProjectDNA-AI-Recommender",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "AI Sentiment Analysis Dashboard",
+      "category": "AI/ML",
+      "description": "An AI-powered sentiment analysis dashboard developed using Machine Learning, Python, API and Natural Language Processing (NLP). The system analyzes user reviews and classifies them as Positive, Negative, or Neutral while providing meaningful insights through an interactive dashboard.",
+      "links": [
+        {
+          "url": "https://sentiment-analysis-dashboard-yote.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/AI-Sentiment-Analysis-Dashboard",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Medical Diagnosis Assistant",
+      "category": "AI/ML",
+      "description": "An AI-powered Medical Diagnosis Assistant developed using Machine Learning and Natural Language Processing (NLP) techniques. The system analyzes user symptoms and provides intelligent health insights, possible disease predictions, and preliminary recommendations to support healthcare decision-making.",
+      "links": [
+        {
+          "url": "https://deft-chimera-a5944f.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/medical-diagnosis-assistant",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "NEXUS – AI Powered Registration Assistant",
+      "category": "AI/ML",
+      "description": "AI-powered full-stack student registration platform with ML-based eligibility and placement prediction, personalized course recommendations, career guidance, resume analysis, voice assistant, analytics, and QR-verified registration.",
+      "links": [
+        {
+          "url": "https://ai-powered-registration-assistant.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/AI-Powered-Registration-Assistant",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "CODEPHANTOM AI — Intelligent Coding Assistant",
+      "category": "AI/ML",
+      "description": "An AI-powered developer workspace supporting 16 programming languages, featuring intelligent code generation, debugging, real-time code execution, automated testing, algorithm visualization, and advanced codebase analysis. Built with Groq AI, Flask, and JDoodle, featuring an immersive Itachi-inspired animated interface.",
+      "links": [
+        {
+          "url": "https://codephantom-ai.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/CodePhantom-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "OrchestrAI",
+      "category": "AI/ML",
+      "description": "An AI-powered workflow orchestrator built with Python, Flask, HTML, CSS, JavaScript, Groq LLM, Multi-agent AI, RBAC that enables intelligent decision-making, risk-aware automation, and human-controlled actions.",
+      "links": [
+        {
+          "url": "https://orchestr-ai-retk.onrender.com",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Orchestr-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "EcoNexa AI",
+      "category": "AI/ML",
+      "description": "EcoNexa AI — An intelligent, AI-powered smart waste management platform that combines predictive analytics, Agentic AI, Generative AI, and sustainability intelligence to build cleaner, smarter cities.",
+      "links": [
+        {
+          "url": "https://econexa-ai.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Econexa-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "GrowthPilot AI",
+      "category": "AI/ML",
+      "description": "GrowthPilot AI is an AI-powered merchant growth copilot that turns transaction data into smart insights, predictions, growth opportunities, and actionable business decisions.",
+      "links": [
+        {
+          "url": "https://growthpilot-ai-oink.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/GrowthPilot-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Agentic AI Customer Intelligence System",
+      "category": "AI/ML",
+      "description": "An end-to-end AI-powered customer analytics platform built using Agentic AI, Groq Cloud AI, FastAPI, Machine Learning, and Data Science. It enables users to upload CSV datasets, perform automated data preprocessing, customer segmentation, AI-driven insights, interactive analytics, intelligent chat, and PDF report generation through a modern and intuitive dashboard.",
+      "links": [
+        {
+          "url": "https://agentic-ai-customer-intelligence-system.onrender.com",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Agentic-AI-Customer-Intelligence-System",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Food Delivery Website",
+      "category": "Web Development",
+      "description": "A responsive food ordering platform that allows users to browse menus, explore food items, and enjoy a modern online ordering experience.",
+      "links": [
+        {
+          "url": "https://sweet-dieffenbachia-a0ad3a.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Food-Delivery-Web-app",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Gemini-Game-Night",
+      "category": "Web Development",
+      "description": "Responsive browser game.",
+      "links": [
+        {
+          "url": "https://gleaming-centaur-b2aa6a.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Gemini-Game-Night",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "NexaBridge AI",
+      "category": "Web Development",
+      "description": "An AI-powered enterprise platform developed during my AI Integration Internship at Nexever. Featuring Groq-powered AI assistance, voice interaction, dynamic data analytics, privacy protection tools, and intelligent workflow automation, NexaBridge AI brings innovation, security, and efficiency into one futuristic workspace.",
+      "links": [
+        {
+          "url": "https://nexabridge-ai.onrender.com",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/NexaBridge-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Women Shield System",
+      "category": "Android",
+      "description": "Women's safety application developed using Android Studio with emergency assistance features.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/Women-Shield-System-App",
+          "label": "View Source"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1ssTmCp5XQHujxGwOKh9DktOnEXq1KdIL/view?usp=sharing",
+          "label": "Download APK"
+        }
+      ]
+    },
+    {
+      "title": "A* Maze Solver",
+      "category": "AI/ML",
+      "description": "An AI-based pathfinding project implementing the A* Search Algorithm to identify the most efficient route through a maze. The project showcases heuristic search techniques and intelligent decision-making used in real-world navigation systems.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/Syntecxhub_Project-Maze-Solver-using-A--Search-",
+          "label": "View Project"
+        }
+      ]
+    },
+    {
+      "title": "Supervised-Learning-Fraud-Detection-Pipeline",
+      "category": "Data Science",
+      "description": "Performed comprehensive data analysis using Python, Pandas, NumPy, Matplotlib, and Seaborn. Identified trends, patterns, correlations, missing values, and generated meaningful business insights through data visualization.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/Supervised-Learning-Fraud-Detection-Pipeline-",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Supervised-Learning-Fraud-Detection-Pipeline-/blob/main/Data%20Science%20Project%202%20Supervised%20Learning(Fraud%20Detection%20pipeline).ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "Diabetes Risk Prediction & Healthcare Analytics",
+      "category": "Data Science",
+      "description": "A machine learning project that analyzes health indicators to predict diabetes risk using multiple classification models, with data visualization and performance evaluation.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/Diabetes-Risk-Prediction-Healthcare-Analytics",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Diabetes-Risk-Prediction-Healthcare-Analytics/blob/main/Diabetes_Risk_Prediction_and_Healthcare_Analytics.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "DataPilot AI",
+      "category": "Data Science",
+      "description": "An AI-powered data science platform that turns any CSV into cleaned data, visual insights, and trained ML models — no code required.",
+      "links": [
+        {
+          "url": "https://datapilot-ai-fcb0.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/DataPilot-AI",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/DataPilot-AI/blob/main/AI%20Data%20Science%20Dashboard.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "Student Performance Statistical Analysis",
+      "category": "Data Science",
+      "description": "Student Performance Statistical Analysis — A Python-based Data Science project that transforms student data into meaningful insights using EDA, hypothesis testing, confidence intervals, and effect-size analysis to uncover patterns in academic performance.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/Student-Performance-Statistical-Analysis",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Student-Performance-Statistical-Analysis/blob/main/Student_Performance_Insights_Statistical_Analysis.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "NOVA - AI Study Assistant",
+      "category": "AI/ML",
+      "description": "Performed comprehensive data analysis using Python, Pandas, NumPy, Matplotlib, and Seaborn. Identified trends, patterns, correlations, missing values, and generated meaningful business insights through data visualization.",
+      "links": [
+        {
+          "url": "https://nova-ai-study-assistant-1.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/NOVA-AI-Study-Assistant",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "DSA King System",
+      "category": "AI/ML",
+      "description": "An AI-powered DSA platform where coding meets adventure. Solve challenges, earn XP, unlock Hunter ranks, and level up your problem-solving skills with an intelligent AI mentor.",
+      "links": [
+        {
+          "url": "https://dsa-king-system.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/DSA-King-System",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "NEXORA Intelligence",
+      "category": "Data Science",
+      "description": "NEXORA Intelligence — An AI-powered Business Intelligence platform that transforms raw sales data into actionable insights through Data Science, Machine Learning, predictive analytics, customer intelligence, and interactive web dashboards—turning data into smarter business decisions.",
+      "links": [
+        {
+          "url": "https://nexora-ntelligence.onrender.com",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/nexora-ntelligence",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/nexora-ntelligence/blob/main/notebooks/01_nexora_sales_eda_ml_analysis.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "ChurnScope-Customer-Churn-Analytics",
+      "category": "Data Science",
+      "description": "ChurnScope — An advanced customer churn analytics project that transforms telecom data into clear visual insights through interactive dashboards, customer segmentation, churn patterns, and revenue-risk analysis using Python, Seaborn, Matplotlib, and Plotly.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/ChurnScope-Customer-Churn-Analytics",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/ChurnScope-Customer-Churn-Analytics/blob/main/ChurnScope_Customer_Churn_Analysis.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "VeriScope-AI",
+      "category": "AI/ML",
+      "description": "VeriScope AI is an ML-powered NLP platform that analyzes claims, detects verification needs, assesses risk and uncertainty, and provides evidence-based insights.",
+      "links": [
+        {
+          "url": "https://veriscope-ai-1.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/VeriScope-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "TalentMind-AI",
+      "category": "AI/ML",
+      "description": "TalentMind AI is an intelligent workforce platform that combines Machine Learning, Generative AI, predictive analytics, and multi-agent reasoning to deliver workforce insights, attrition analysis, skill intelligence, recruitment matching, risk detection, and actionable HR recommendations.",
+      "links": [
+        {
+          "url": "https://talentmind-ai-tnje.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/TalentMind-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "AegisSwarm",
+      "category": "AI/ML",
+      "description": "A security-first multi-agent AI system that enables controlled agent collaboration through secure delegation, authorization enforcement, attack simulation, and auditable actions.",
+      "links": [
+        {
+          "url": "https://aegisswarm.onrender.com",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Aegisswarm",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "AquaHeat AI",
+      "category": "AI/ML",
+      "description": "AquaHeat AI is an AI-powered environmental intelligence platform that analyzes heat risks, explores water challenges, and simulates climate scenarios to support smarter, sustainable decision-making.",
+      "links": [
+        {
+          "url": "https://aquaheat-ai.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Aquaheat-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "ThreatGuard MCP",
+      "category": "AI/ML",
+      "description": "An advanced AI-powered cybersecurity intelligence platform integrating Model Context Protocol (MCP), Groq AI, and CISA threat intelligence. Features intelligent CVE risk analysis, interactive threat investigation, AI voice assistance, and automated security reporting. Built with Python, Flask, and Generative AI to transform complex vulnerability data into actionable security insights.",
+      "links": [
+        {
+          "url": "https://threatguard-mcp.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/ThreatGuard-MCP",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "FitVision AI",
+      "category": "AI/ML",
+      "description": "**FitVision AI** is an intelligent fitness companion that uses AI-powered computer vision to analyze workouts, track exercise performance, and provide real-time guidance—making fitness more interactive, personalized, and data-driven.",
+      "links": [
+        {
+          "url": "https://fitvision-ai-37ve.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/fitvision-ai",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "AI Career Accelerator",
+      "category": "AI/ML",
+      "description": "\"AI Career Accelerator — turns any resume into an interview-ready action plan with resume scoring, mock interviews, and skill roadmaps.\"",
+      "links": [
+        {
+          "url": "https://ai-career-accelerator-er1h.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/AI-Career-Accelerator",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Robot Browser AI",
+      "category": "AI/ML",
+      "description": "An AI-powered autonomous browser featuring intelligent web automation, multi-agent workflows, research-to-Excel, and BUSTED AI for smart document verification, making browsing faster, smarter, and more secure.\"",
+      "links": [
+        {
+          "url": "https://robot-browser-ai.onrender.com/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Robot-Browser-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "BeyondTrip-AI",
+      "category": "AI/ML",
+      "description": "\"**BeyondTrip** is an AI-powered travel optimizer that compares travel modes, analyzes group preferences, calculates trip costs, and delivers personalized recommendations with a trip-aware AI chatbot.\"",
+      "links": [
+        {
+          "url": "https://beyondtrip-ai.onrender.com",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/BeyondTrip-AI",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Unsupervised Learning (Customer Segmentation)",
+      "category": "Data Science",
+      "description": "A Data Science project that uses customer behavior, purchasing patterns, and demographic data to identify distinct customer groups. The analysis helps businesses understand customer needs, improve marketing strategies, and enhance customer engagement through data-driven decision-making.",
+      "links": [
+        {
+          "url": "https://customer-segmentation-lnyk.onrender.com",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Customer-Segmentation",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Unsupervised-Learning-Customer-Segmentation-/blob/main/Unsupervised%20Learning%20(Customer%20Segmentation).ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "IrisVision AI",
+      "category": "Data Science",
+      "description": "An interactive, AI-powered Data Science and Machine Learning project developed using Python, Scikit-learn, and Jupyter Notebook. IrisVision AI combines real-time flower species prediction, Explainable AI (XAI), interactive data visualizations, intelligent data quality analysis, and advanced ML model comparison. It transforms raw data into meaningful insights through predictive analytics, model evaluation, and automated Excel reporting.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/IrisVision-AI",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/IrisVision-AI/blob/main/IrisVision_AI.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "NLP & Sentiment Analysis",
+      "category": "Data Science",
+      "description": "An AI-powered NLP dashboard that analyzes customer reviews and classifies them as Positive, Negative, or Neutral using Machine Learning and Natural Language Processing. The project includes an interactive frontend built with HTML, CSS, and JavaScript, a Flask backend, and a complete Jupyter Notebook for data preprocessing, model training, and evaluation.",
+      "links": [
+        {
+          "url": "https://nlp-sentiment-analysis-kp9w.onrender.com",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/NLP-Sentiment-Analysis",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/NLP-Sentiment-Analysis/blob/main/NLP%20%26%20Sentiment%20Analysis.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "E-Commerce Product Return Sustainability Prediction",
+      "category": "Data Science",
+      "description": "A machine learning-based Data Science project that predicts product return likelihood in e-commerce businesses, helping companies reduce operational costs, improve sustainability, and optimize customer satisfaction.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/E-Commerce-Product-Return-Sustainability-Prediction",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/E-Commerce-Product-Return-Sustainability-Prediction/blob/main/E-Commerce_Return_Prediction.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "Air Quality Data Science",
+      "category": "Data Science",
+      "description": "A real-world Data Science project that analyzes air-quality patterns using Python, EDA, statistical analysis, visualization, feature engineering, and Machine Learning to uncover meaningful environmental insights and predictive trends.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/Air-Quality-Data-Science",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Air-Quality-Data-Science/blob/main/Air_Quality_Data_Science_Project.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "customer-churn-analysis-python",
+      "category": "Data Science",
+      "description": "A Python-powered customer analytics project that transforms raw churn data into meaningful patterns, visualizations, and actionable insights.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/customer-churn-analysis-python",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/customer-churn-analysis-python/blob/main/Customer_Churn_Analysis_Using_Python.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "Advanced EDA and Feature Engineering",
+      "category": "Data Science",
+      "description": "A Data Science project focused on extracting valuable insights from raw data through advanced exploratory analysis, feature engineering, data visualization, and preprocessing techniques.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/Advanced-EDA-and-Feature-Engineering",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Advanced-EDA-and-Feature-Engineering/blob/main/Data%20Science%20Project%201%20-%20Advanced%20EDA%20and%20Feature%20Engineering%20-%20Copy.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "RealtyScope",
+      "category": "Data Science",
+      "description": "An innovative Data Science & Machine Learning project that transforms California housing data into actionable insights. Featuring OLS, Ridge & Lasso Regression, interactive analytics dashboards, Explainable AI (XAI), an ML Model Battle Arena, and live housing price prediction, RealtyScope combines intelligent analytics with data-driven real estate forecasting.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/RealtyScope",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/RealtyScope/blob/main/RealtyScope.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "Churn Intelligence Lab",
+      "category": "Data Science",
+      "description": "An end-to-end Machine Learning project that predicts customer churn using Logistic Regression, Random Forest, and XGBoost. Features data analysis, model evaluation, customer risk prediction, and an interactive retention simulator to generate actionable business insights.",
+      "links": [
+        {
+          "url": "https://github.com/rohanbhowm25308/Churn-Intelligence-Lab",
+          "label": "Source Code"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Churn-Intelligence-Lab/blob/main/Churn_Intelligence_Lab.ipynb",
+          "label": "View Notebook"
+        }
+      ]
+    },
+    {
+      "title": "Spotify Clone Web",
+      "category": "Web Development",
+      "description": "Modern Spotify-inspired music streaming interface.",
+      "links": [
+        {
+          "url": "https://splendid-gelato-0c1ce4.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Spotify-Clone",
+          "label": "Source Code"
+        }
+      ]
+    },
+    {
+      "title": "Startup-Product Landing Page",
+      "category": "Web Development",
+      "description": "Modern Spotify-inspired music streaming interface.",
+      "links": [
+        {
+          "url": "https://astounding-valkyrie-f4ea9c.netlify.app/",
+          "label": "Live Demo"
+        },
+        {
+          "url": "https://github.com/rohanbhowm25308/Startup-Product-Landing-Page",
+          "label": "Source Code"
+        }
+      ]
+    }
+  ],
+  "contact": [
+    {
+      "name": "Gmail",
+      "url": "mailto:bhowmikrohan83@gmail.com"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/rohanbhowm25308"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rohan-bhowmik-b014473a1"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/rohan_._.bhowmik.84?igsh=MWx3dWM5dHl1dWZsbQ=="
+    },
+    {
+      "name": "Phone",
+      "url": "tel:+917982914191"
+    },
+    {
+      "name": "WhatsApp",
+      "url": "https://wa.me/917982914191"
+    }
+  ],
+  "pages": {
+    "Home": "index.html",
+    "About": "about.html",
+    "Portfolio Statistics": "statistics.html",
+    "Skills": "skills.html",
+    "Experience": "experience.html",
+    "Tech Roadmap": "roadmap.html",
+    "Why Hire Me": "hire-me.html",
+    "Projects": "projects.html",
+    "GitHub Statistics": "github.html",
+    "Contact": "contact.html"
+  },
+  "notes": "Information is from the current portfolio. Roadmap topics are learning goals, not evidence of mastery. Skill bars are self-assessments. GitHub statistics are fetched on the GitHub page and may change; do not invent numbers. Training programmes, certificates and internships should not be conflated. For dates, metrics or credentials not explicitly stated, say they are not specified."
+}
