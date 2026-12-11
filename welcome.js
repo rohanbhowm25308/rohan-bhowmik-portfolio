@@ -13,6 +13,10 @@
  document.addEventListener('keydown', event => { if (!event.repeat) greet(); }, true);
  window.addEventListener('load', greet, {once:true});
  window.addEventListener('rb:intro-ready', event => {
+   if (event.detail?.openingBlocked) {
+     audio.src = 'rb-opening.mp3';
+     offset = 2.32;
+   }
    if (!event.detail?.audio) { greet(); return; }
    done = true;
    audio = event.detail.audio;

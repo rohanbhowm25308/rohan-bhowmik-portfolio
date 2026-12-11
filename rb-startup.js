@@ -28,7 +28,7 @@
       setTimeout(() => {
         root.classList.remove('rb-intro-active');
         window.dispatchEvent(new CustomEvent('rb:intro-ready', {
-          detail: continueAudio && hero ? {audio, voiceStart: 2.32} : null
+          detail: continueAudio && hero ? {audio, voiceStart: 2.32} : {openingBlocked: waiting}
         }));
       }, 224);
     }
@@ -40,6 +40,7 @@
       else frame = requestAnimationFrame(animate);
     }
     function play() {
+      cancelAnimationFrame(frame);
       waiting = false;
       hint.textContent = 'Press Esc to skip';
       clearTimeout(timer);
@@ -51,13 +52,17 @@
         if (error.name !== 'NotAllowedError') { finish(); return; }
         clearTimeout(timer);
         waiting = true;
-        for (const animation of animations) animation.currentTime = 1800;
-        hint.textContent = 'Tap the RB logo or press Enter to start with sound';
-        const skip = document.createElement('button');
-        skip.type = 'button';
-        skip.textContent = 'Skip intro';
-        skip.onclick = event => { event.stopPropagation(); finish(); };
-        hint.append(' · ', skip);
+        hint.textContent = '';
+        const started = performance.now();
+        function advanceSilently(now) {
+          if (closed || !waiting) return;
+          const elapsed = (now - started) * 1.5;
+          for (const animation of animations) animation.currentTime = Math.min(elapsed, 3120);
+          if (elapsed >= 3120) finish();
+          else frame = requestAnimationFrame(advanceSilently);
+        }
+        frame = requestAnimationFrame(advanceSilently);
+        timer = setTimeout(() => finish(), 2300);
       });
     }
     intro.style.animation = 'none';
